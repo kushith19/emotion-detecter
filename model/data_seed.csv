@@ -1,0 +1,10 @@
+text,label
+"I'm stuck and it's so frustrating","Frustration"
+"This is hard I want to give up","Frustration"
+"I can't figure this out","Frustration"
+"I'm not sure about the boundary conditions","Confusion"
+"Maybe I should try two pointers?","Confusion"
+"How does the merge step compare?","Confusion"
+"Okay, so next I compare left[i] and right[j]","Neutral"
+"I think I need two pointers here","Neutral"
+"Let me check the indices again","Neutral"
